@@ -1,0 +1,2 @@
+instrument,laser,direction,segment,first_flag,confirmed,detectors,n_detectors,n_on_laser,need
+LSRFortessa,Red 640,1,1,2025-06-17,2025-06-17,"AF700, APC, APC-Cy7",3,3,2

@@ -1,0 +1,4 @@
+date,instrument,event,detail
+2026-01-05,LSRFortessa,Baseline established,New QC baseline after installation
+2026-03-18,LSRFortessa,Service,Vendor service visit: red laser replaced
+2026-06-02,LSRFortessa,Bead lot change,New QC bead lot loaded

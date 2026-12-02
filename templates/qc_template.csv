@@ -1,0 +1,4 @@
+date,instrument,laser,detector,pmtv,rcv_pct,qc_result,run,pmtv_baseline,bead_lot
+2026-01-05,LSRFortessa,Red 640,APC,512.4,2.91,Passed,1,510.0,LOT-0001
+2026-01-05,LSRFortessa,Red 640,APC-Cy7,598.1,3.12,Passed,1,596.5,LOT-0001
+2026-01-05,LSRFortessa,Blue 488,FITC,455.0,2.64,Passed,1,453.8,LOT-0001
